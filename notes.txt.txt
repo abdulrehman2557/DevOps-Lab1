@@ -1,3 +1,0 @@
-This is My First DevOps Lab.
-Now Tracking the File.
-Now I am Switch to the Branch name first and edit the file then commit in the branch name first.
